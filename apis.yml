@@ -1,4 +1,5 @@
 name: Amazon Lake Formation
+
 deliveryModel:
   model: saas
   open_source: false
@@ -11,15 +12,20 @@ deliveryModel:
   - pricing
   generated: '2026-08-28'
   method: derived
+
 specificationVersion: '0.23'
+
 segments:
 - Data Lakes
 - Analytics
-description: AWS Lake Formation is a service that makes it easy to set up a secure data lake in days, providing
-  centralized governance and security for data stored in Amazon S3 and other AWS data stores with fine-grained access
-  control.
+
+description: AWS Lake Formation is a service that makes it easy to set up a secure data lake in days, providing centralized governance and security
+  for data stored in Amazon S3 and other AWS data stores with fine-grained access control.
+
 url: https://aws.amazon.com/lake-formation/
+
 type: Index
+
 accessModel:
   pricing: unknown
   onboarding: unknown
@@ -30,10 +36,12 @@ accessModel:
   confidence: low
   source:
   - authentication
+  - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png
+
 tags:
 - Access Control
 - Analytics
@@ -48,50 +56,59 @@ tags_raw:
 - Data Governance
 - Data Lake
 - S3
+
 created: '2024-01-15'
+
 modified: '2026-09-16'
-apis:
-- aid: amazon-lake-formation:amazon-lake-formation-resources-api
-  name: Amazon Lake Formation Resources API
-  description: Data lake resource management
-  humanURL: https://aws.amazon.com/lake-formation/
-  baseURL: https://lakeformation.amazonaws.com
-  tags:
-  - Resources
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-lake-formation-resources-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/lake-formation/latest/dg/what-is-lake-formation.html
-  - type: Pricing
-    url: https://aws.amazon.com/lake-formation/pricing/
-  - type: GettingStarted
-    url: https://aws.amazon.com/lake-formation/getting-started/
-  - type: FAQ
-    url: https://aws.amazon.com/lake-formation/faqs/
-  - type: Features
-    url: https://aws.amazon.com/lake-formation/features/
-  - type: APIReference
-    url: https://docs.aws.amazon.com/lake-formation/latest/APIReference/Welcome.html
-  - type: JSONLD
-    url: json-ld/amazon-lake-formation-context.jsonld
-  - type: JSONSchema
-    url: json-schema/amazon-lake-formation-resource-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-lake-formation-permission-schema.json
-- aid: amazon-lake-formation:amazon-lake-formation-operations-api
-  name: Amazon Lake Formation Lake Formation Operations API
-  description: >-
-    The Lake Formation Operations API from Amazon Lake Formation — 62 operation(s) for lake formation
-    operations.
-  humanURL: https://aws.amazon.com/lake-formation/
-  baseURL: https://lakeformation.amazonaws.com
-  tags:
-  - Lake Formation Operations
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-lake-formation-operations-api-openapi.yml
+
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+  url: https://apievangelist.com
+
 common:
+- type: Spectral
+  url: rules/amazon-lake-formation-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-lake-formation-rules.yml
+- type: Spectral
+  url: rules/amazon-lake-formation-jsonschema-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-lake-formation-vocabulary.yml
+- type: DataModel
+  url: data-model/amazon-lake-formation-data-model.yml
+- type: CLI
+  url: cli/amazon-lake-formation-cli.yml
+- type: ChangeLog
+  url: changelog/amazon-lake-formation-changelog.yml
+- type: Lifecycle
+  url: lifecycle/amazon-lake-formation-lifecycle.yml
+- type: ErrorCatalog
+  url: errors/amazon-lake-formation-error-codes.yml
+- type: ErrorCatalog
+  url: errors/amazon-lake-formation-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-lake-formation-conformance.yml
+- type: LLMsTxt
+  url: llms/amazon-lake-formation-llms.txt
+- type: SecurityTxt
+  url: well-known/amazon-lake-formation-security.txt
+- type: WellKnown
+  url: well-known/amazon-lake-formation-well-known.yml
+- type: Hosts
+  url: hosts/amazon-lake-formation-hosts.yml
+- type: Vendors
+  url: vendors/amazon-lake-formation-vendors.yml
+- type: Packages
+  url: packages/amazon-lake-formation-packages.yml
+- type: SignUp
+  url: https://signin.aws.amazon.com/signup?request_type=builderId
+- type: Security
+  url: https://aws.amazon.com/security/?nc2=h_dsc_aa_sec
+- type: Newsroom
+  url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
+- type: GettingStarted
+  url: https://developer.amazon.com/frustration-free-setup
 - type: CapabilityMap
   url: capabilities/amazon-lake-formation-capability-edges.yml
   name: Amazon Lake Formation Business Capability Map
@@ -155,8 +172,6 @@ common:
   url: https://docs.aws.amazon.com/lake-formation/
 - type: Pricing
   url: https://aws.amazon.com/lake-formation/pricing/
-- type: GettingStarted
-  url: https://aws.amazon.com/lake-formation/getting-started/
 - type: FAQ
   url: https://aws.amazon.com/lake-formation/faqs/
 - type: PrivacyPolicy
@@ -203,6 +218,63 @@ common:
   url: https://aws.amazon.com/marketplace
 - type: Portal
   url: https://aws.amazon.com/
+- type: UsageTerms
+  url: terms/amazon-lake-formation-terms-of-service.yml
+- type: Attestations
+  url: compliance/amazon-lake-formation-compliance.yml
+- type: AIPreferences
+  url: ai-preferences/amazon-lake-formation-ai-preferences.yml
+
+apis:
+- aid: amazon-lake-formation:amazon-lake-formation-resources-api
+  name: Amazon Lake Formation Resources API
+  description: Data lake resource management
+  humanURL: https://aws.amazon.com/lake-formation/
+  baseURL: https://lakeformation.amazonaws.com
+  tags:
+  - Resources
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-lake-formation-resources-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/lake-formation/latest/dg/what-is-lake-formation.html
+  - type: Pricing
+    url: https://aws.amazon.com/lake-formation/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/lake-formation/faqs/
+  - type: Features
+    url: https://aws.amazon.com/lake-formation/features/
+  - type: APIReference
+    url: https://docs.aws.amazon.com/lake-formation/latest/APIReference/Welcome.html
+  - type: JSONLD
+    url: json-ld/amazon-lake-formation-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-lake-formation-resource-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lake-formation-permission-schema.json
+- aid: amazon-lake-formation:amazon-lake-formation-operations-api
+  name: Amazon Lake Formation Lake Formation Operations API
+  description: The Lake Formation Operations API from Amazon Lake Formation — 62 operation(s) for lake formation operations.
+  humanURL: https://aws.amazon.com/lake-formation/
+  baseURL: https://lakeformation.amazonaws.com
+  tags:
+  - Lake Formation Operations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-lake-formation-operations-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-lake-formation-get-table-objects-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lake-formation-describe-lake-formation-identity-center-configuration-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lake-formation-update-lake-formation-identity-center-configuration-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lake-formation-create-lake-formation-identity-center-configuration-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lake-formation-get-temporary-glue-table-credentials-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lake-formation-get-temporary-glue-partition-credentials-request-schema.json
+
 integrations:
 - name: Sign in
 - name: Agent Mode
@@ -213,10 +285,14 @@ integrations:
 - name: Become a Channel Partner
 - name: Sell in AWS Marketplace
 - name: Manage Your Account
-maintainers:
-- FN: Kin Lane
-  email: kin@apievangelist.com
-  url: https://apievangelist.com
+
 include: []
+
 x-parent: amazon-web-services
+
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 6
+  pass: local-v6

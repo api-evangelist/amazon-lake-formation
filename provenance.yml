@@ -5,6 +5,9 @@ artifacts:
   agentic-access/amazon-lake-formation-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/amazon-lake-formation-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   arazzo/amazon-lake-formation-audit-resource-permissions-workflow.yml:
     method: derived
     evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
@@ -29,6 +32,15 @@ artifacts:
   capabilities/amazon-lake-formation-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  changelog/amazon-lake-formation-changelog.yml:
+    method: searched
+    evidence: declared in the artifact
+  cli/amazon-lake-formation-cli.yml:
+    method: searched
+    evidence: declared in the artifact
   collections/amazon-lake-formation-resources-api.opencollection.json:
     method: derived
     evidence: openapi/amazon-lake-formation-resources-api
@@ -41,6 +53,21 @@ artifacts:
   collections/amazon-lake-formation.postman_collection.json:
     method: derived
     evidence: openapi/amazon-lake-formation
+  compliance/amazon-lake-formation-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
+  conformance/amazon-lake-formation-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  data-model/amazon-lake-formation-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  errors/amazon-lake-formation-error-codes.yml:
+    method: searched
+    evidence: declared in the artifact
+  errors/amazon-lake-formation-problem-types.yml:
+    method: derived
+    evidence: declared in the artifact
   examples/amazon-lake-formation-permission-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -53,6 +80,9 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-lake-formation-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -62,10 +92,28 @@ artifacts:
   json-ld/amazon-lake-formation-context.jsonld:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-lake-formation-create-lake-formation-identity-center-configuration-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lake-formation-describe-lake-formation-identity-center-configuration-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lake-formation-get-table-objects-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lake-formation-get-temporary-glue-partition-credentials-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lake-formation-get-temporary-glue-table-credentials-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-lake-formation-permission-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-lake-formation-resource-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lake-formation-update-lake-formation-identity-center-configuration-request-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-structure/amazon-lake-formation-permission-structure.json:
@@ -77,7 +125,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -146,16 +194,33 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  openapi/_original/amazon-lake-formation-openapi.yml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  lifecycle/amazon-lake-formation-lifecycle.yml:
+    method: searched
+    evidence: declared in the artifact
+  llms/amazon-lake-formation-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-lake-formation-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-lake-formation-mcp.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/amazon-lake-formation-operations-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-lake-formation-resources-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  packages/amazon-lake-formation-packages.yml:
+    method: searched
+    evidence: declared in the artifact
+  patterns/amazon-lake-formation-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/amazon-lake-formation-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -163,9 +228,12 @@ artifacts:
     method: derived
     evidence: openapi/amazon-lake-formation
   rate-limits/amazon-lake-formation-rate-limits.yml:
-    method: generated
+    method: searched
     evidence: declared in the artifact
   rules/amazon-lake-formation-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/amazon-lake-formation-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-lake-formation-spectral-rules.yml:
@@ -181,8 +249,27 @@ artifacts:
     method: searched
     evidence: declared in the artifact
   smithy/lakeformation-2017-03-31.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/lakeformation/service/2017-03-31/lakeformation-2017-03-31.json
+      (sha256 594f5ba2f7f8, fetched 2026-11-11T21:11:31+00:00)
+  terms/amazon-lake-formation-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-lake-formation-vendors.yml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-lake-formation-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-lake-formation-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-lake-formation-midway-auth-openid-configuration.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-lake-formation-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-lake-formation-well-known.yml:
     method: unknown
     evidence: no authorship recorded
